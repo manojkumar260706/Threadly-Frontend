@@ -1,5 +1,5 @@
-const BASE_URL = '/api';
-const BACKEND_URL = 'https://threadly-backend-vmvj.onrender.com';
+const BASE_URL = 'https://threadly-blogs.duckdns.org/api';
+const BACKEND_URL = BASE_URL;
 
 function getToken() {
     return localStorage.getItem('threadly_token');

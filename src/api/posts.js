@@ -31,5 +31,5 @@ export function getTrendingTags(limit = 10) {
 }
 
 export function searchAll(q) {
-    return get('/api/search', { q });
+    return get('/search', { q });
 }
